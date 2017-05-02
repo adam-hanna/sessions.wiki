@@ -1,1 +1,1 @@
-Welcome to the go-sessions wiki!
+Welcome to the sessions wiki!
