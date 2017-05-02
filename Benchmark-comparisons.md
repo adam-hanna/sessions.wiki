@@ -1,0 +1,1 @@
+A repo where I compare benchmarks to other session services can be found, [here](https://github.com/adam-hanna/sessions-comparison).
