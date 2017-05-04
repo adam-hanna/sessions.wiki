@@ -1,0 +1,1 @@
+The default session store is redis.
