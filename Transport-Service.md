@@ -12,7 +12,7 @@ type Options struct {
 
 A transport service can be created by calling the New function: `seshTransport := transport.New(transport.Options{})`
 
-If you'd like to define your own transport service, it's as easy as implementing the methods of the transport interface. Say for example that you'd like to transport hashed sessionID's in the header `X-Session-Token`, for example:
+If you'd like to define your own transport service, it's as easy as implementing the methods of the transport interface. Say that you'd like to transport hashed sessionID's in the header `X-Session-Token`, for example:
 
 ~~~go
 type HeaderTransport struct {
