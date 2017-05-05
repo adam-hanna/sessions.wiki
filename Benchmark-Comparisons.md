@@ -1,4 +1,4 @@
-A repo where I compare benchmarks to other session services can be found, [here](https://github.com/adam-hanna/sessions-comparison). The results have been copied, below:
+A repo where I compare benchmarks to other session services can be found, [here](https://github.com/adam-hanna/sessions-comparison). The results have been copied, below. Nanoseconds per operation for this package were more than half of the gorilla sessions package.
 
 
 ## [github.com/adam-hanna/sessions](https://github.com/adam-hanna/sessions)
